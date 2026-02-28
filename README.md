@@ -22,6 +22,7 @@
 - Галерея с фильтрацией
 
 ## Структура проекта:
+```text
 ISRPO_LABA13_Belyaev_Selivan0f/
 ├── index.html # Главная страница (лабораторная работа)
 ├── portfolio.html # Финальное портфолио
@@ -37,6 +38,7 @@ ISRPO_LABA13_Belyaev_Selivan0f/
 ├── step11_finalPortfolioLab13_Belyaev.png
 ├── step11_finalFooterLab13_Belyaev.png
 └── step11_finalMobileLab13_Belyaev.png
+```
 ## Как запустить:
 
 1. Откройте файл `index.html` или `portfolio.html` в браузере
