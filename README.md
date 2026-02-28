@@ -32,12 +32,12 @@ ISRPO_LABA13_Belyaev_Selivan0f/
 ├── custom.css # Кастомные стили для всех страниц
 ├── README.md # Описание проекта
 └── img/ # Папка со скриншотами
-├── step11_finalHeroLab13_Belyaev.png
-├── step11_finalAboutLab13_Belyaev.png
-├── step11_finalSkillsLab13_Belyaev.png
-├── step11_finalPortfolioLab13_Belyaev.png
-├── step11_finalFooterLab13_Belyaev.png
-└── step11_finalMobileLab13_Belyaev.png
+    ├── step11_finalHeroLab13_Belyaev.png
+    ├── step11_finalAboutLab13_Belyaev.png
+    ├── step11_finalSkillsLab13_Belyaev.png
+    ├── step11_finalPortfolioLab13_Belyaev.png
+    ├── step11_finalFooterLab13_Belyaev.png
+    └── step11_finalMobileLab13_Belyaev.png
 ```
 ## Как запустить:
 
